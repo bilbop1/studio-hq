@@ -1,0 +1,6 @@
+{
+  "projects": [
+    {"name": "Design", "folder": ".", "status": "Choose a layout"},
+    {"name": "Editing", "folder": ".", "status": "Waiting for a preview"}
+  ]
+}

@@ -1,0 +1,16 @@
+*
+!/.gitignore
+!/.gitattributes
+!/*.md
+!/LICENSE
+!/hq_projects.example.json
+!/local_http.py
+!/smoke.py
+!/test_feed.py
+!/feed_server/
+!/feed_server/__main__.py
+!/feed_server/__init__.py
+!/client_godot/
+!/client_godot/main.gd
+!/client_godot/main.tscn
+!/client_godot/project.godot
